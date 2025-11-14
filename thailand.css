@@ -1,0 +1,34 @@
+:root {
+  --red: #d7141a;
+  --white: #ffffff;
+  --blue: #0a2b87;
+}
+
+/* Ukuran dan rasio bendera (3:2) */
+.flag {
+  width: 500px;
+  aspect-ratio: 3 / 2;
+  margin: 40px auto;
+  display: grid;
+  grid-template-rows: 1fr 1fr 2fr 1fr 1fr; /* 1:1:2:1:1 */
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.stripe {
+  width: 100%;
+  height: 100%;
+}
+
+.red {
+  background: var(--red);
+}
+
+.white {
+  background: var(--white);
+}
+
+.blue {
+  background: var(--blue);
+}

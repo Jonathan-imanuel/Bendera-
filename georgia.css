@@ -1,0 +1,83 @@
+.flag {
+    width: 400px;
+    height: 250px;
+    background-color: white;
+    position: relative;
+    border: 4px solid black;
+}
+
+
+.salib-utama-vertikal {
+    position: absolute;
+    width: 60px;
+    height: 100%;
+    background-color: red;
+    left: 42%;
+    top: 0;
+    
+}
+
+
+.salib-utama-horizontal {
+    position: absolute;
+    width: 100%;
+    height: 60px;
+    background-color: red;
+    top: 40%;
+    left: 0;
+   
+}
+.salib_kecil_kiri_atas{
+    width: 171px;
+    height: 100px;
+    background-color: white;
+    position: relative;
+    left: 3;
+    bottom: 254px;
+}
+
+.salib_kecil_horizontal{
+    position: absolute;
+    width: 60px;
+    height: 20%;
+    background-color: red;
+    left: 30%;
+    top: 40;
+}
+
+.salib_kecil_vertikal{
+     position: absolute;
+    width: 20px;
+    height: 60%;
+    background-color: red;
+    left: 42%;
+    top: 20;
+}
+
+.salib_kecil_kanan_atas{
+     width: 171px;
+    height: 100px;
+    background-color: white;
+    position: relative;  
+    bottom: 354px;  
+    left:229px;
+}
+
+.salib_kecil_kanan_bawah{
+     width: 170px;
+    height: 90px;
+    background-color: white;
+    position: relative;  
+    bottom: 384px;
+    left:3px;
+
+}
+
+.salib_kecil_kiri_bawah{
+   width: 171px;
+    height: 90px;
+    background-color: white;
+    position: relative;   
+    bottom: 295px;
+    left: 233px;
+}
